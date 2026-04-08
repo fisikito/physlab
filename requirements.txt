@@ -1,0 +1,10 @@
+# Core dependencies
+numpy>=1.24
+scipy>=1.10
+sympy>=1.12
+pandas>=2.0
+matplotlib>=3.7
+
+# Optional: Jupyter interface
+# ipywidgets>=8.0
+# jupyterlab>=4.0
